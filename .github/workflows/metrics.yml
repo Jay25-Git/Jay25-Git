@@ -1,0 +1,40 @@
+name: Metrics
+on:
+  schedule: [{ cron: "0 0 * * *" }]   # daily at 05:30 IST
+  workflow_dispatch:                  # lets you run it manually from the Actions tab
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Jay25-Git
+          template: classic
+          base: header, activity, community, repositories
+          config_timezone: Asia/Kolkata
+
+          # Contribution calendar (full year)
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+          # Most-used languages
+          plugin_languages: yes
+          plugin_languages_ignored: html, css, scss
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+
+          # Coding habits (when you commit, indentation, etc.)
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+
+          # GitHub achievements
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: B
