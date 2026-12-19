@@ -1,17 +1,18 @@
 Hey! I'm Jai (Bale Rao Jai Vishnu Vardhan Rao), a CS student at NIAT and the founder of [NoktoLabs](https://github.com/NoktoLabs).
 
-I'm into full-stack dev, AI/ML and data. Honestly, I learn best by just building stuff and breaking it until it works. 
+I'm into full-stack dev, AI/ML and data. Honestly, I learn best by just building stuff and breaking it until it works.
 
 Lately I've been playing with SQL + Python for data, RAG and GenAI experiments, and building UIs with React, Next.js and Flutter on top of FastAPI / Node.js backends.
 
-- 🔨I have a Web-Agency called Nokto. Check Out Nokto.in
+- 🔨 Running **Nokto**, a web agency. Check it out at [nokto.in](https://nokto.in)
 - 🏙️ Built **[Altus](https://altus-swart.vercel.app)**, a scroll-driven 3D landing page with Next.js + Three.js
-- 🛹Also working with StudLyf for building the next big thing in student growth.
+- 🛹 Working with **StudLyf** on the next big thing in student growth
+- 🌱 Contributing to open source: FOSSASIA eventyay, Sugar Labs Music Blocks, Accord Project, AboutCode
 
 <table>
   <tr>
-    <td valign="middle">
-      <img src="https://gh-readme-profile.vercel.app/api?username=Jay25-Git&theme=dark" alt="GitHub Stats" />
+    <td valign="top">
+      <img src="metrics.svg" alt="My GitHub metrics" />
     </td>
     <td valign="middle" align="center">
       <img src="koi/koi.gif" width="256" alt="My koi, redrawn nightly from my GitHub activity" /><br />
@@ -20,7 +21,7 @@ Lately I've been playing with SQL + Python for data, RAG and GenAI experiments, 
   </tr>
 </table>
 
-### 🌐 Socials:
+### 🌐 Socials
 
 ---
 
@@ -28,7 +29,7 @@ Lately I've been playing with SQL + Python for data, RAG and GenAI experiments, 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-vishnu/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vishnuvardhan2050@gmail.com)
 
-### 💻 Tech Stack:
+### 💻 Tech Stack
 
 ---
 
