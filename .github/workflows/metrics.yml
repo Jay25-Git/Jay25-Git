@@ -27,14 +27,3 @@ jobs:
           plugin_languages_ignored: html, css, scss
           plugin_languages_details: percentage
           plugin_languages_limit: 8
-
-          # Coding habits (when you commit, indentation, etc.)
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-
-          # GitHub achievements
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: B
