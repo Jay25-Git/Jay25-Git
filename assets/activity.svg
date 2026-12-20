@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130">
+  <style>
+    @font-face { font-family: 'Anton'; src: url(data:font/woff2;base64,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) format('woff2'); }
+    .t { font-family: 'Anton', Impact, sans-serif; font-size: 78px; fill: #4B4C57; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; opacity: 0; }
+    @keyframes pulse { 0% { transform: scale(0.5); opacity: .45; } 100% { transform: scale(1.6); opacity: 0; } }
+  </style>
+  <defs>
+    <pattern id="gactivity" width="65" height="65" patternUnits="userSpaceOnUse">
+      <path d="M 65 0 L 0 0 0 65" fill="none" stroke="#3a3a3a" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fadeactivity" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.06"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.75"/>
+    </linearGradient>
+    <mask id="mactivity"><rect width="1200" height="130" fill="url(#fadeactivity)"/></mask>
+    <clipPath id="cactivity"><rect width="1200" height="130" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#cactivity)">
+    <rect width="1200" height="130" fill="#E1E1E1"/>
+    <rect width="1200" height="130" fill="url(#gactivity)" mask="url(#mactivity)"/>
+
+    <text class="t" x="48" y="93">ACTIVITY</text>
+    <circle class="halo" cx="307.3" cy="85.1" r="16.0" fill="#A23B55" opacity="0.15"/>
+    <circle class="pulse" cx="307.3" cy="85.1" r="16.0" fill="#A23B55"/>
+    <circle cx="307.3" cy="85.1" r="8.0" fill="#A23B55"/>
+  </g>
+</svg>
