@@ -18,6 +18,8 @@
 <a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr&type=pullrequests"><img src="assets/card-oss.svg" width="49%" alt="Open source: FOSSASIA, Sugar Labs, Accord Project, AboutCode" /></a>
 </p>
 
+<a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr+org%3Afossasia+org%3Asugarlabs+org%3Aaccordproject+org%3Aaboutcode-org&type=pullrequests&s=created&o=desc"><img src="assets/oss-card.svg" width="100%" alt="Open source: my pull requests to FOSSASIA, Sugar Labs, Accord Project and AboutCode, updated daily" /></a>
+
 <img src="assets/stack-card.svg" width="100%" alt="Stack: Python, Java, TypeScript, JavaScript, React, Next.js, Three.js, Flutter, Node.js, FastAPI, Spring Boot, MySQL, PostgreSQL, NumPy, Pandas, Git, GitHub, VS Code" />
 
 <img src="assets/activity.svg" width="100%" alt="Activity" />
