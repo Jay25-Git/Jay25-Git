@@ -1,6 +1,6 @@
-<div align="center">
+<p align="center"><a href="https://nokto.in"><img src="assets/cards/hero.svg" width="100%" alt="Jai. I build websites, AI agents and full-stack apps that ship." /></a></p>
 
-<a href="https://nokto.in"><img src="assets/hero-v2.svg" width="100%" alt="Jai. I build websites, AI agents and full-stack apps that ship." /></a>
+<div align="center">
 
 [![Book a free call](https://img.shields.io/badge/Book_a_free_call-A23B55?style=for-the-badge&logoColor=white)](https://nokto.in)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4B4C57?style=for-the-badge&logo=vercel&logoColor=white)](https://jayvishnu.vercel.app)
@@ -9,19 +9,4 @@
 
 </div>
 
-<img src="assets/about.svg" width="100%" alt="About" />
-
-<p align="center">
-<a href="https://nokto.in"><img src="assets/card-nokto.svg" width="49%" alt="Nokto: websites, AI agents and automations that bring in revenue" /></a>
-<a href="https://altus-swart.vercel.app"><img src="assets/card-altus.svg" width="49%" alt="Altus: scroll-driven 3D landing page, Next.js and Three.js" /></a>
-<img src="assets/card-studlyf.svg" width="49%" alt="StudLyf: full-stack dev, building for student growth" />
-<a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr&type=pullrequests"><img src="assets/card-oss.svg" width="49%" alt="Open source: FOSSASIA, Sugar Labs, Accord Project, AboutCode" /></a>
-</p>
-
-<a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr+org%3Afossasia+org%3Asugarlabs+org%3Aaccordproject+org%3Aaboutcode-org&type=pullrequests&s=created&o=desc"><img src="assets/oss-prs.svg" width="100%" alt="Open source: my pull requests to FOSSASIA, Sugar Labs, Accord Project and AboutCode, updated daily" /></a>
-
-<img src="assets/stack-card.svg" width="100%" alt="Stack: Python, Java, TypeScript, JavaScript, React, Next.js, Three.js, Flutter, Node.js, FastAPI, Spring Boot, MySQL, PostgreSQL, NumPy, Pandas, Git, GitHub, VS Code" />
-
-<img src="assets/activity-card.svg" width="100%" alt="Activity: contributions, current and longest streak, last 6 months of contributions, and my koi drawn nightly by git-koi" />
-
-<a href="https://nokto.in"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. Let's build something: nokto.in" /></a>
+<p align="center"><img src="assets/cards/about.svg" width="100%" alt="About: I learn by building things and breaking them until they work. CS student at NIAT." /><a href="https://nokto.in"><img src="assets/cards/nokto.svg" width="50%" alt="Nokto: websites, AI agents and automations that bring in revenue" /></a><a href="https://altus-swart.vercel.app"><img src="assets/cards/altus.svg" width="50%" alt="Altus: scroll-driven 3D landing page, Next.js and Three.js" /></a><img src="assets/cards/studlyf.svg" width="50%" alt="StudLyf: full-stack dev, building for student growth" /><a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr+org%3Afossasia+org%3Asugarlabs+org%3Aaccordproject+org%3Aaboutcode-org&type=pullrequests&s=created&o=desc"><img src="assets/cards/oss-short.svg" width="50%" alt="Open source: FOSSASIA, Sugar Labs, Accord Project, AboutCode" /></a><a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr+org%3Afossasia+org%3Asugarlabs+org%3Aaccordproject+org%3Aaboutcode-org&type=pullrequests&s=created&o=desc"><img src="assets/cards/oss.svg" width="100%" alt="Open source pull requests, updated daily" /></a><img src="assets/cards/stack.svg" width="100%" alt="Stack: Python, Java, TypeScript, JavaScript, React, Next.js, Three.js, Flutter, Node.js, FastAPI, Spring Boot, MySQL, PostgreSQL, NumPy, Pandas, Git, GitHub, VS Code" /><img src="assets/cards/activity.svg" width="100%" alt="Activity: contributions, streaks, last 6 months, and my koi drawn nightly by git-koi" /><a href="https://nokto.in"><img src="assets/cards/footer.svg" width="100%" alt="Thanks for stopping by. Let's build something: nokto.in" /></a></p>
