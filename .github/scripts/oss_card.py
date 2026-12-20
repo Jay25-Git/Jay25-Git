@@ -1,4 +1,4 @@
-"""Render assets/oss-card.svg: Jay's open-source pull requests in the Nokto style.
+"""Render assets/oss-prs.svg: Jay's open-source pull requests in the Nokto style.
 
 Runs in GitHub Actions (see .github/workflows/oss-card.yml) with only the
 Python standard library. Lists merged and open PRs in the orgs below.
@@ -13,7 +13,7 @@ import urllib.request
 USER = "Jay25-Git"
 ORGS = ["fossasia", "sugarlabs", "accordproject", "aboutcode-org"]
 MAX_ROWS = 6
-OUT = "assets/oss-card.svg"
+OUT = "assets/oss-prs.svg"
 FONTS = "assets/fonts"
 
 BG, INK, MUTED, LIGHT, RED, CHIP = "#E1E1E1", "#4B4C57", "#A7A7AB", "#9C9CA3", "#A23B55", "#D3D3D6"
@@ -70,18 +70,9 @@ def grid(w, h, step=65):
 
 
 def render(prs):
-    merged = sum(p["merged"] for p in prs)
-    review = len(prs) - merged
-    projects = len({p["repo"] for p in prs})
     rows = sorted(prs, key=lambda p: not p["merged"])[:MAX_ROWS]  # merged first, newest first
-    W, top, RH = 1200, 330, 76
+    W, top, RH = 1200, 222, 76
     H = top + max(len(rows), 1) * RH + 20
-
-    stats = ""
-    for i, (num, label) in enumerate([(merged, "MERGED"), (review, "IN REVIEW"), (projects, "PROJECTS")]):
-        x = 50 + i * 230
-        stats += (f'    <text class="n" x="{x}" y="245">{num}</text>\n'
-                  f'    <text class="l" x="{x + 2}" y="275">{label}</text>\n')
 
     body = ""
     for i, p in enumerate(rows):
@@ -122,7 +113,7 @@ def render(prs):
     <circle cx="{48 + tw + 16}" cy="92" r="8" fill="{RED}"/>
     <text class="l" x="{W - 50}" y="60" text-anchor="end">UPDATED DAILY</text>
     <text class="d" x="50" y="150">Pull requests to FOSSASIA, Sugar Labs, Accord Project &amp; AboutCode.</text>
-{stats}{body}  </g>
+{body}  </g>
 </svg>'''
 
 
