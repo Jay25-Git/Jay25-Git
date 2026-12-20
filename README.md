@@ -18,7 +18,7 @@
 <a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr&type=pullrequests"><img src="assets/card-oss.svg" width="49%" alt="Open source: FOSSASIA, Sugar Labs, Accord Project, AboutCode" /></a>
 </p>
 
-<img src="assets/stack.svg" width="100%" alt="Stack: Python, Java, TypeScript, JavaScript, React, Next.js, Three.js, Flutter, Node.js, FastAPI, Spring Boot, MySQL, PostgreSQL, NumPy, Pandas, Git, GitHub, VS Code" />
+<img src="assets/stack.svg?v=2" width="100%" alt="Stack: Python, Java, TypeScript, JavaScript, React, Next.js, Three.js, Flutter, Node.js, FastAPI, Spring Boot, MySQL, PostgreSQL, NumPy, Pandas, Git, GitHub, VS Code" />
 
 <img src="assets/activity.svg" width="100%" alt="Activity" />
 
