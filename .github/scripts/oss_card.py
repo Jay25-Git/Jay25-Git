@@ -1,4 +1,4 @@
-"""Render assets/oss-prs.svg: Jay's open-source pull requests in the Nokto style.
+"""Render assets/cards/oss.svg: Jay's open-source pull requests in the Nokto style.
 
 Runs in GitHub Actions (see .github/workflows/oss-card.yml) with only the
 Python standard library. Lists merged and open PRs in the orgs below.
@@ -13,7 +13,7 @@ import urllib.request
 USER = "Jay25-Git"
 ORGS = ["fossasia", "sugarlabs", "accordproject", "aboutcode-org"]
 MAX_ROWS = 6
-OUT = "assets/oss-prs.svg"
+OUT = "assets/cards/oss.svg"
 FONTS = "assets/fonts"
 
 BG, INK, MUTED, LIGHT, RED, CHIP = "#E1E1E1", "#4B4C57", "#A7A7AB", "#9C9CA3", "#A23B55", "#D3D3D6"
@@ -91,7 +91,7 @@ def render(prs):
         body = f'    <text class="t" x="50" y="{top + 22}">First PRs on the way.</text>\n'
 
     tw = 381  # width of "OPEN SOURCE" in Anton at 78px
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W + 24}" height="{H + 24}" viewBox="-12 -12 {W + 24} {H + 24}">
   <style>
     @font-face {{ font-family: 'Anton'; src: url(data:font/woff2;base64,{font("anton.woff2")}) format('woff2'); }}
     @font-face {{ font-family: 'Inter6'; src: url(data:font/woff2;base64,{font("inter-600.woff2")}) format('woff2'); }}
@@ -119,6 +119,7 @@ def render(prs):
 
 if __name__ == "__main__":
     svg = render(search())
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(svg)
     print(f"wrote {OUT}")

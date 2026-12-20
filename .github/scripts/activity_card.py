@@ -1,4 +1,4 @@
-"""Render assets/activity-card.svg: streaks, a 6-month heatmap and the koi, in the Nokto style.
+"""Render assets/cards/activity.svg: streaks, a 6-month heatmap and the koi, in the Nokto style.
 
 Runs in GitHub Actions after the koi is redrawn (see .github/workflows/activity-card.yml),
 using only the Python standard library.
@@ -10,7 +10,7 @@ import os
 import urllib.request
 
 USER = "Jay25-Git"
-OUT = "assets/activity-card.svg"
+OUT = "assets/cards/activity.svg"
 KOI = "koi/koi.gif"
 FONTS = "assets/fonts"
 WEEKS = 26
@@ -120,7 +120,7 @@ def render(joined, days):
         cells += f'    <rect x="{x}" y="{y}" width="17" height="17" rx="4" fill="{level(c, peak)}"/>\n'
 
     koi = b64(KOI)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W + 24}" height="{H + 24}" viewBox="-12 -12 {W + 24} {H + 24}">
   <style>
     @font-face {{ font-family: 'Anton'; src: url(data:font/woff2;base64,{b64(os.path.join(FONTS, "anton.woff2"))}) format('woff2'); }}
     @font-face {{ font-family: 'Inter6'; src: url(data:font/woff2;base64,{b64(os.path.join(FONTS, "inter-600.woff2"))}) format('woff2'); }}
@@ -161,6 +161,7 @@ def render(joined, days):
 
 if __name__ == "__main__":
     joined, days = fetch()
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(render(joined, days))
     print(f"wrote {OUT}")
