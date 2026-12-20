@@ -11,54 +11,70 @@
 
 </div>
 
-## 👋 About me
+## <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="32" alt="" /> About me
 
-- 🎓 CS student at **NIAT**, learning by building things and breaking them until they work
-- 🔨 Founder of **[Nokto](https://nokto.in)**, a web agency, and **[NoktoLabs](https://github.com/NoktoLabs)**
-- 🏙️ Built **[Altus](https://altus-swart.vercel.app)**, a scroll-driven 3D landing page (Next.js + Three.js)
-- 🛹 Full-stack dev at **StudLyf**, building the next big thing in student growth
-- 🌱 Contributing to **FOSSASIA eventyay**, **Sugar Labs Music Blocks**, **Accord Project** and **AboutCode**
+<table>
+  <tr>
+    <td valign="middle">
 
-## 🛠️ Tech Stack
+🎓 CS student at **NIAT**, I learn by building things and breaking them until they work
 
-<div align="center">
+🔨 Founder of **[Nokto](https://nokto.in)**, a web agency, and **[NoktoLabs](https://github.com/NoktoLabs)**
 
-<img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="70" alt="Python">
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="70" alt="JavaScript">
-<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="70" alt="React">
-<img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="70" alt="Node.js">
-<img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="70" alt="Git">
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="70" alt="GitHub">
-<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="70" alt="VS Code">
+🏙️ Built **[Altus](https://altus-swart.vercel.app)**, a scroll-driven 3D landing page
 
-<br /><br />
+🛹 Full-stack dev at **StudLyf**, building for student growth
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+🌱 Open source: **FOSSASIA**, **Sugar Labs**, **Accord Project**, **AboutCode**
 
-</div>
+</td>
+<td align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="340" alt="Coding" />
+    </td>
+  </tr>
+</table>
 
-## 📊 GitHub Activity
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="32" alt="" /> Tech Stack
 
 <table align="center">
   <tr>
-    <td valign="top">
-      <img src="metrics.svg" alt="My top languages and contribution calendar" />
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?theme=dark&i=py,java,ts,js" alt="Python, Java, TypeScript, JavaScript" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,threejs,flutter" alt="React, Next.js, Three.js, Flutter" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?theme=dark&i=nodejs,fastapi,spring" alt="Node.js, FastAPI, Spring Boot" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?theme=dark&i=mysql,postgres" alt="MySQL, PostgreSQL" /> &nbsp; <sub>+ NumPy · Pandas</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?theme=dark&i=git,github,vscode" alt="Git, GitHub, VS Code" /></td>
+  </tr>
+</table>
+
+## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="32" alt="" /> GitHub Activity
+
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://streak-stats.demolab.com?user=Jay25-Git&theme=tokyonight&hide_border=true&background=0D1117&ring=8957E5&fire=1F6FEB&currStreakLabel=58A6FF" alt="Streak stats" />
     </td>
-    <td valign="middle" align="center">
-      <img src="koi/koi.gif" width="240" alt="My koi, redrawn nightly from my GitHub activity" /><br />
+    <td align="center" valign="middle">
+      <img src="koi/koi.gif" width="220" alt="My koi, redrawn nightly from my GitHub activity" /><br />
       <sub>Drawn nightly by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a></sub>
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <img src="metrics.svg" alt="Top languages and contribution calendar" />
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="" />
