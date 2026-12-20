@@ -1,70 +1,54 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=220&section=header&text=Jai%20Vishnu&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Builder%20%C2%B7%20Founder%20%40%20Nokto%20%C2%B7%20CS%20%40%20NIAT&descAlignY=58&descSize=18" width="100%" alt="Jai Vishnu" />
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="380" alt="Animated hello" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-stack+developer+%F0%9F%9B%A0%EF%B8%8F;AI%2FML+%26+GenAI+explorer+%F0%9F%A4%96;Founder+%40+Nokto+%F0%9F%94%A8;Open-source+contributor+%F0%9F%8C%B1" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&lines=I'm+Jai+Vishnu;I+build+for+the+web+%26+AI;Founder+%40+Nokto;CS+student+%40+NIAT" alt="I'm Jai Vishnu" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://jayvishnu.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-vishnu/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnuvardhan2050@gmail.com)
-[![Nokto](https://img.shields.io/badge/Nokto.in-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nokto.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jay-vishnu/)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnuvardhan2050@gmail.com)
+[![Nokto](https://img.shields.io/badge/Nokto.in-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nokto.in)
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
 </div>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="32" alt="" /> About me
 
 <table>
   <tr>
     <td valign="middle">
 
-🎓 CS student at **NIAT**, I learn by building things and breaking them until they work
+### About me
 
-🔨 Founder of **[Nokto](https://nokto.in)**, a web agency, and **[NoktoLabs](https://github.com/NoktoLabs)**
+I learn by building things and breaking them until they work.
 
-🏙️ Built **[Altus](https://altus-swart.vercel.app)**, a scroll-driven 3D landing page
-
-🛹 Full-stack dev at **StudLyf**, building for student growth
-
-🌱 Open source: **FOSSASIA**, **Sugar Labs**, **Accord Project**, **AboutCode**
+- 🔨 Founder of **[Nokto](https://nokto.in)** and **[NoktoLabs](https://github.com/NoktoLabs)**
+- 🏙️ Built **[Altus](https://altus-swart.vercel.app)**, a 3D scroll-driven landing page
+- 🛹 Full-stack dev at **StudLyf**
+- 🌱 Open source: FOSSASIA · Sugar Labs · Accord Project · AboutCode
 
 </td>
 <td align="center" valign="middle">
-      <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="340" alt="Coding" />
+      <img src="https://user-images.githubusercontent.com/74038190/212284068-b4ee9a5c-331c-4d18-9481-53dd6b9debd5.gif" width="260" alt="Code the cool stuff" />
     </td>
   </tr>
 </table>
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="32" alt="" /> Tech Stack
+<div align="center">
 
-<table align="center">
-  <tr>
-    <td align="center"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?theme=dark&i=py,java,ts,js" alt="Python, Java, TypeScript, JavaScript" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,threejs,flutter" alt="React, Next.js, Three.js, Flutter" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?theme=dark&i=nodejs,fastapi,spring" alt="Node.js, FastAPI, Spring Boot" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?theme=dark&i=mysql,postgres" alt="MySQL, PostgreSQL" /> &nbsp; <sub>+ NumPy · Pandas</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?theme=dark&i=git,github,vscode" alt="Git, GitHub, VS Code" /></td>
-  </tr>
-</table>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="32" alt="" /> GitHub Activity
+### Stack
 
-<table align="center">
+<img src="https://skillicons.dev/icons?theme=dark&perline=8&i=py,java,ts,js,react,nextjs,threejs,flutter,nodejs,fastapi,spring,mysql,postgres,git,github,vscode" alt="Python, Java, TypeScript, JavaScript, React, Next.js, Three.js, Flutter, Node.js, FastAPI, Spring Boot, MySQL, PostgreSQL, Git, GitHub, VS Code" />
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
+
+### Activity
+
+<table>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=Jay25-Git&theme=tokyonight&hide_border=true&background=0D1117&ring=8957E5&fire=1F6FEB&currStreakLabel=58A6FF" alt="Streak stats" />
+      <img src="https://streak-stats.demolab.com?user=Jay25-Git&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Streak stats" />
     </td>
     <td align="center" valign="middle">
       <img src="koi/koi.gif" width="220" alt="My koi, redrawn nightly from my GitHub activity" /><br />
@@ -73,8 +57,10 @@
   </tr>
 </table>
 
-<div align="center">
-  <img src="metrics.svg" alt="Top languages and contribution calendar" />
-</div>
+<img src="metrics.svg" alt="Top languages and contribution calendar" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="" />
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="" />
+
+<sub>Thanks for stopping by ✌️</sub>
+
+</div>
