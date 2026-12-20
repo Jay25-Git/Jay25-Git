@@ -11,12 +11,12 @@
 
 <img src="assets/about.svg" width="100%" alt="About" />
 
-I learn by building things and breaking them until they work. CS student at **NIAT**.
-
-- **Nokto** · founder of [nokto.in](https://nokto.in) and [NoktoLabs](https://github.com/NoktoLabs): websites, AI agents & automations that bring in revenue
-- **Altus** · a scroll-driven 3D landing page in Next.js + Three.js → [live](https://altus-swart.vercel.app)
-- **StudLyf** · full-stack dev, building for student growth
-- **Open source** · FOSSASIA eventyay, Sugar Labs Music Blocks, Accord Project, AboutCode
+<p align="center">
+<a href="https://nokto.in"><img src="assets/card-nokto.svg" width="49%" alt="Nokto: websites, AI agents and automations that bring in revenue" /></a>
+<a href="https://altus-swart.vercel.app"><img src="assets/card-altus.svg" width="49%" alt="Altus: scroll-driven 3D landing page, Next.js and Three.js" /></a>
+<img src="assets/card-studlyf.svg" width="49%" alt="StudLyf: full-stack dev, building for student growth" />
+<a href="https://github.com/search?q=author%3AJay25-Git+type%3Apr&type=pullrequests"><img src="assets/card-oss.svg" width="49%" alt="Open source: FOSSASIA, Sugar Labs, Accord Project, AboutCode" /></a>
+</p>
 
 <img src="assets/stack.svg" width="100%" alt="Stack" />
 
