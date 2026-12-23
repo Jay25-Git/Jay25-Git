@@ -53,18 +53,18 @@
     <text class="r" x="1150" y="382" text-anchor="end">#446</text>
     <line x1="50" x2="1150" y1="428" y2="428" stroke="#C9C9CC"/>
     <rect x="50" y="452" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="473" text-anchor="middle">MERGED</text>
-    <text class="r" x="182" y="458">accordproject/template-playground</text>
-    <text class="t" x="182" y="484">fix(design-v2): keep Back and Next together when the footer wraps</text>
-    <text class="r" x="1150" y="458" text-anchor="end">#1261</text>
+    <text class="r" x="182" y="458">fossasia/eventyay</text>
+    <text class="t" x="182" y="484">fix(admin): use the shared drag handle on the organiser forms list</text>
+    <text class="r" x="1150" y="458" text-anchor="end">#8435</text>
     <line x1="50" x2="1150" y1="504" y2="504" stroke="#C9C9CC"/>
-    <rect x="50" y="528" width="108" height="32" rx="16" fill="#D3D3D6"/><text class="pi" x="104" y="549" text-anchor="middle">IN REVIEW</text>
-    <text class="r" x="182" y="534">accordproject/apap</text>
-    <text class="t" x="182" y="560">fix(crud): return typed not-found errors from single-resource routes</text>
-    <text class="r" x="1150" y="534" text-anchor="end">#505</text>
+    <rect x="50" y="528" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="549" text-anchor="middle">MERGED</text>
+    <text class="r" x="182" y="534">fossasia/eventyay-interpretation</text>
+    <text class="t" x="182" y="560">fix(models): add the missing migration for the manual interpreter choice</text>
+    <text class="r" x="1150" y="534" text-anchor="end">#165</text>
     <line x1="50" x2="1150" y1="580" y2="580" stroke="#C9C9CC"/>
-    <rect x="50" y="604" width="108" height="32" rx="16" fill="#D3D3D6"/><text class="pi" x="104" y="625" text-anchor="middle">IN REVIEW</text>
-    <text class="r" x="182" y="610">fossasia/eventyay</text>
-    <text class="t" x="182" y="636">chore(video): upgrade Sass to 2.1.0</text>
-    <text class="r" x="1150" y="610" text-anchor="end">#8611</text>
+    <rect x="50" y="604" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="625" text-anchor="middle">MERGED</text>
+    <text class="r" x="182" y="610">accordproject/template-playground</text>
+    <text class="t" x="182" y="636">fix(design-v2): keep Back and Next together when the footer wraps</text>
+    <text class="r" x="1150" y="610" text-anchor="end">#1261</text>
   </g>
 </svg>
