@@ -39,32 +39,32 @@
     <line x1="50" x2="1150" y1="200" y2="200" stroke="#C9C9CC"/>
     <rect x="50" y="224" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="245" text-anchor="middle">MERGED</text>
     <text class="r" x="182" y="230">accordproject/apap</text>
-    <text class="t" x="182" y="256">test(templates): add getStateTypes to the author metadata template fake</text>
-    <text class="r" x="1150" y="230" text-anchor="end">#504</text>
+    <text class="t" x="182" y="256">fix(crud): return typed not-found errors from single-resource routes</text>
+    <text class="r" x="1150" y="230" text-anchor="end">#505</text>
     <line x1="50" x2="1150" y1="276" y2="276" stroke="#C9C9CC"/>
     <rect x="50" y="300" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="321" text-anchor="middle">MERGED</text>
     <text class="r" x="182" y="306">accordproject/apap</text>
-    <text class="t" x="182" y="332">fix(agreements): set the LCP Link headers on agreements fetched by URI</text>
-    <text class="r" x="1150" y="306" text-anchor="end">#469</text>
+    <text class="t" x="182" y="332">test(templates): add getStateTypes to the author metadata template fake</text>
+    <text class="r" x="1150" y="306" text-anchor="end">#504</text>
     <line x1="50" x2="1150" y1="352" y2="352" stroke="#C9C9CC"/>
     <rect x="50" y="376" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="397" text-anchor="middle">MERGED</text>
     <text class="r" x="182" y="382">accordproject/apap</text>
-    <text class="t" x="182" y="408">fix(agreements): accept the agreement URI on the trigger, convert, terms and lega…</text>
-    <text class="r" x="1150" y="382" text-anchor="end">#446</text>
+    <text class="t" x="182" y="408">fix(agreements): set the LCP Link headers on agreements fetched by URI</text>
+    <text class="r" x="1150" y="382" text-anchor="end">#469</text>
     <line x1="50" x2="1150" y1="428" y2="428" stroke="#C9C9CC"/>
     <rect x="50" y="452" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="473" text-anchor="middle">MERGED</text>
-    <text class="r" x="182" y="458">fossasia/eventyay</text>
-    <text class="t" x="182" y="484">fix(admin): use the shared drag handle on the organiser forms list</text>
-    <text class="r" x="1150" y="458" text-anchor="end">#8435</text>
+    <text class="r" x="182" y="458">accordproject/apap</text>
+    <text class="t" x="182" y="484">fix(agreements): accept the agreement URI on the trigger, convert, terms and lega…</text>
+    <text class="r" x="1150" y="458" text-anchor="end">#446</text>
     <line x1="50" x2="1150" y1="504" y2="504" stroke="#C9C9CC"/>
     <rect x="50" y="528" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="549" text-anchor="middle">MERGED</text>
-    <text class="r" x="182" y="534">fossasia/eventyay-interpretation</text>
-    <text class="t" x="182" y="560">fix(models): add the missing migration for the manual interpreter choice</text>
-    <text class="r" x="1150" y="534" text-anchor="end">#165</text>
+    <text class="r" x="182" y="534">fossasia/eventyay</text>
+    <text class="t" x="182" y="560">fix(admin): use the shared drag handle on the organiser forms list</text>
+    <text class="r" x="1150" y="534" text-anchor="end">#8435</text>
     <line x1="50" x2="1150" y1="580" y2="580" stroke="#C9C9CC"/>
     <rect x="50" y="604" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="625" text-anchor="middle">MERGED</text>
-    <text class="r" x="182" y="610">accordproject/template-playground</text>
-    <text class="t" x="182" y="636">fix(design-v2): keep Back and Next together when the footer wraps</text>
-    <text class="r" x="1150" y="610" text-anchor="end">#1261</text>
+    <text class="r" x="182" y="610">fossasia/eventyay-interpretation</text>
+    <text class="t" x="182" y="636">fix(models): add the missing migration for the manual interpreter choice</text>
+    <text class="r" x="1150" y="610" text-anchor="end">#165</text>
   </g>
 </svg>
