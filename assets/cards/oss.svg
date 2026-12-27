@@ -48,23 +48,23 @@
     <text class="r" x="1150" y="306" text-anchor="end">#504</text>
     <line x1="50" x2="1150" y1="352" y2="352" stroke="#C9C9CC"/>
     <rect x="50" y="376" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="397" text-anchor="middle">MERGED</text>
-    <text class="r" x="182" y="382">accordproject/apap</text>
-    <text class="t" x="182" y="408">fix(agreements): set the LCP Link headers on agreements fetched by URI</text>
-    <text class="r" x="1150" y="382" text-anchor="end">#469</text>
+    <text class="r" x="182" y="382">fossasia/eventyay</text>
+    <text class="t" x="182" y="408">chore(video): upgrade Sass to 2.1.0</text>
+    <text class="r" x="1150" y="382" text-anchor="end">#8611</text>
     <line x1="50" x2="1150" y1="428" y2="428" stroke="#C9C9CC"/>
     <rect x="50" y="452" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="473" text-anchor="middle">MERGED</text>
     <text class="r" x="182" y="458">accordproject/apap</text>
-    <text class="t" x="182" y="484">fix(agreements): accept the agreement URI on the trigger, convert, terms and lega…</text>
-    <text class="r" x="1150" y="458" text-anchor="end">#446</text>
+    <text class="t" x="182" y="484">fix(agreements): set the LCP Link headers on agreements fetched by URI</text>
+    <text class="r" x="1150" y="458" text-anchor="end">#469</text>
     <line x1="50" x2="1150" y1="504" y2="504" stroke="#C9C9CC"/>
     <rect x="50" y="528" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="549" text-anchor="middle">MERGED</text>
-    <text class="r" x="182" y="534">fossasia/eventyay</text>
-    <text class="t" x="182" y="560">fix(admin): use the shared drag handle on the organiser forms list</text>
-    <text class="r" x="1150" y="534" text-anchor="end">#8435</text>
+    <text class="r" x="182" y="534">accordproject/apap</text>
+    <text class="t" x="182" y="560">fix(agreements): accept the agreement URI on the trigger, convert, terms and lega…</text>
+    <text class="r" x="1150" y="534" text-anchor="end">#446</text>
     <line x1="50" x2="1150" y1="580" y2="580" stroke="#C9C9CC"/>
     <rect x="50" y="604" width="108" height="32" rx="16" fill="#A23B55"/><text class="pw" x="104" y="625" text-anchor="middle">MERGED</text>
-    <text class="r" x="182" y="610">fossasia/eventyay-interpretation</text>
-    <text class="t" x="182" y="636">fix(models): add the missing migration for the manual interpreter choice</text>
-    <text class="r" x="1150" y="610" text-anchor="end">#165</text>
+    <text class="r" x="182" y="610">fossasia/eventyay</text>
+    <text class="t" x="182" y="636">fix(admin): use the shared drag handle on the organiser forms list</text>
+    <text class="r" x="1150" y="610" text-anchor="end">#8435</text>
   </g>
 </svg>
